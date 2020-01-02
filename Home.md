@@ -30,7 +30,7 @@ local chemical correlation effects on the magnetic structure, phase stability,
 and mechanical properties of solid state materials with complex structures.
 
 Ther starting point of the MuST package is the integration of two research codes: LSMS
-(formerly LSMS3) and MST (formerly MST2), both are originally based on the legacy LSMS-1
+(formerly LSMS-3) and MST (formerly MST-2), both are originally based on the legacy LSMS-1
 code developed in the mid of 1990s in Oak Ridge National Laboratory.
 
 The LSMS code, maintained by Markus Eisenbach, is mainly written in C++. It consists
