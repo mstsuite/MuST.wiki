@@ -41,18 +41,18 @@ nearly ideal linear scaling with 96% parallel scaling efficiency across the Tita
 at ORNL.
 
 The MST code, maintained by Yang Wang, is mainly written in FORTRAN 90. It focuses on physics
-capabilities, and in the mean time serves as a platform for implementing and testing full-
+capabilities, and in the meantime## #  serves as a platform for implementing and testing full-
 potential multiple scattering theory and its numerical algorithms. It consists of LSMS, KKR,
 and KKR-CPA codes and is capable of performing 1) muffin-tin and full-potential;
 2) non-relativistic, scalar-relativistic, and fully-relativistic; and 3) non-spin-polarized,
 spin-polarized, and spin-canted ab initio electronic structure calculations.
 
 The MuST project is a team effort, requiring to involve dedicated researchers from condensed
-matter physics, high performance computing, computational materials science, applied mathematics
+matter physics, high-performance`` computing, computational materials science, applied mathematics
 and software engineering communities. The current participants of the MuST project include:
 * Chioncel, Liviu (Institute of Physics, Augsburg University, Germany)
 * Eisenbach, Markus (Center for Computational Sciences, Oak Ridge National Laboratory, USA)
-* Tam, Ka-ming (Department of Physics, Louisianna State University, USA)
+* Tam, Ka-Ming (Department of Physics, Louisianna State University, USA)
 * Terletska, Hanna (Department of Physics, Middle Tennessee State University, USA)
 * Wang, Yang (Pittsburgh Supercomputing Center, Carnegie Mellon University, USA)
 * Zhang, Yi (Kavli Institute for Theoretical Sciences, Beijing 100190, China)
