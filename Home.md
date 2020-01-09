@@ -32,7 +32,7 @@ and software engineering communities. The current participants of the MuST proje
 * Chioncel, Liviu (Institute of Physics, Augsburg University, Germany)
 
 
-The **ultimate goal **of MuST project is to provide a computational framework for
+The **ultimate goal** of MuST project is to provide a computational framework for
 the investigation of quantum phase transitions and electron localization in the
 presence of disorder in real materials, and enable the computational study of
 local chemical correlation effects on the magnetic structure, phase stability,
