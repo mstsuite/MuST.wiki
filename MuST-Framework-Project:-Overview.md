@@ -86,7 +86,7 @@ Here you can find more information on the physics of MuST.
 
 
 
-**ACKNOWLEDGEMENT:**
+### ACKNOWLEDGEMENT
 
 The current research efforts in the development of MuST are supported in part by NSF Office
 of Advanced Cyberinfrastructure and the Division of Materials Research within the NSF
