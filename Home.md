@@ -69,6 +69,16 @@ formalism with cluster embedding in an effective medium with the Typical Medium
 Dynamical Cluster Approximation (TMDCA), which enables a scalable approach for first
 principles studies of quantum materials.
 
+# MuST Installation  Instructions
+
+
+# Physics with MuST
+## KKR
+## Electron Localization 
+## Electron Transport in Disordered Systems
+
+
+
 **ACKNOWLEDGEMENT:**
 
 The current research efforts in the development of MuST are supported in part by NSF Office
