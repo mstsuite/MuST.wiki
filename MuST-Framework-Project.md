@@ -90,5 +90,5 @@ The current research efforts in the development of MuST are supported in part by
 of Advanced Cyberinfrastructure and the Division of Materials Research within the NSF
 Directorate of Mathematical and Physical Sciences under award number 1931367 (Terletska),
 1931445 (Tam), and 1931525 (Wang).
-
+![NSF2](https://user-images.githubusercontent.com/13786069/72039308-2ceeef80-326a-11ea-9f78-d1e0be890194.png)
 ![NSF](https://user-images.githubusercontent.com/13786069/72039248-e7cabd80-3269-11ea-8b11-ef7499ebb1ca.png)
