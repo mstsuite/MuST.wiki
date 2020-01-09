@@ -22,6 +22,12 @@ the method, a linear scaling ab initio code capable of treating extremely large
 disordered systems from the first principles using the largest parallel supercomputers
 available. 
 
+The **ultimate goal** of MuST project is to provide a computational framework for
+the investigation of quantum phase transitions and electron localization in the
+presence of disorder in real materials, and enable the computational study of
+local chemical correlation effects on the magnetic structure, phase stability,
+and mechanical properties of solid state materials with complex structures.
+
 # MuST Team
 
 ![MuST_Team](https://user-images.githubusercontent.com/13786069/72038509-47739980-3267-11ea-9c7d-7025567e3764.png)
@@ -38,12 +44,6 @@ and software engineering communities. The current participants of the MuST proje
 * Zhang, Yi (Kavli Institute for Theoretical Sciences, Beijing 100190, China)
 * Chioncel, Liviu (Institute of Physics, Augsburg University, Germany)
 
-
-The **ultimate goal** of MuST project is to provide a computational framework for
-the investigation of quantum phase transitions and electron localization in the
-presence of disorder in real materials, and enable the computational study of
-local chemical correlation effects on the magnetic structure, phase stability,
-and mechanical properties of solid state materials with complex structures.
 
 
 ## History of MuST development
@@ -76,7 +76,7 @@ principles studies of quantum materials.
 # MuST Installation  Instructions
 
 
-# Physics with MuST
+# Physics you can do with MuST
 ## KKR
 ## Electron Localization 
 ## Electron Transport in Disordered Systems
