@@ -22,6 +22,10 @@ the method, a linear scaling ab initio code capable of treating extremely large
 disordered systems from the first principles using the largest parallel supercomputers
 available. 
 
+# MuST Team
+
+![MuST_Team](https://user-images.githubusercontent.com/13786069/72038509-47739980-3267-11ea-9c7d-7025567e3764.png)
+
 The MuST project is a team effort, requiring to involve dedicated researchers from condensed
 matter physics, high-performance`` computing, computational materials science, applied mathematics
 and software engineering communities. The current participants of the MuST project include:
