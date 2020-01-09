@@ -7,6 +7,8 @@ study of quantum phenomena in disordered materials. The MuST package is now
 (as of January 1st, Year 2020) free to download on GitHub (https://github.com/mstsuite/MuST)
 under a BSD 3-clause license.
 
+![MuSt_software](https://user-images.githubusercontent.com/13786069/72037956-6d983a00-3265-11ea-8789-e7cab5b45436.png)
+
 
 MuST is developed based on full-potential multiple scattering theory, also
 known as the Korringa-Kohn-Rostoker (KKR) method, with Green's function approach. It is
