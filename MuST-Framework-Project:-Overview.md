@@ -76,7 +76,7 @@ principles studies of quantum materials.
 
 # MuST Installation  Instructions
 
-
+[https://github.com/mstsuite/MuST](https://github.com/mstsuite/MuST)
 
 # Physics with MuST
 
