@@ -37,10 +37,10 @@ and software engineering communities. The current participants of the MuST proje
 
 
 * Wang, Yang (Pittsburgh Supercomputing Center, Carnegie Mellon University, USA)
-* Tam, Ka-Ming (Department of Physics, Louisianna State University, USA)
-* Terletska, Hanna (Department of Physics, Middle Tennessee State University, USA)
 * Eisenbach, Markus (Center for Computational Sciences, Oak Ridge National Laboratory, USA)
+* Tam, Ka-Ming (Department of Physics, Louisianna State University, USA)
 * Zhang, Yi (Kavli Institute for Theoretical Sciences, Beijing 100190, China)
+* Terletska, Hanna (Department of Physics, Middle Tennessee State University, USA)
 * Chioncel, Liviu (Institute of Physics, Augsburg University, Germany)
 
 
