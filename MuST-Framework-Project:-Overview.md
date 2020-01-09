@@ -77,7 +77,9 @@ principles studies of quantum materials.
 # MuST Installation  Instructions
 
 
+# Physics with MuST
 
+[https://github.com/mstsuite/MuST/wiki/Physics-you-can-do-with-MuST](https://github.com/mstsuite/MuST/wiki/Physics-you-can-do-with-MuST)
 
 ## KKR
 ## Electron Localization 
