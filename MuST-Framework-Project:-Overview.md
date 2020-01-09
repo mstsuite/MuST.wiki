@@ -78,15 +78,11 @@ principles studies of quantum materials.
 
 [https://github.com/mstsuite/MuST](https://github.com/mstsuite/MuST)
 
-# Physics with MuST
+# Physics of MuST
 
 Here you can find more information on the physics of MuST.
 
 [https://github.com/mstsuite/MuST/wiki/Physics-you-can-do-with-MuST](https://github.com/mstsuite/MuST/wiki/Physics-you-can-do-with-MuST)
-
-## KKR
-## Electron Localization 
-## Electron Transport in Disordered Systems
 
 
 
