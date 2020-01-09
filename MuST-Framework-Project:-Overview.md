@@ -79,6 +79,8 @@ principles studies of quantum materials.
 
 # Physics with MuST
 
+Here you can find more information on the physics of MuST.
+
 [https://github.com/mstsuite/MuST/wiki/Physics-you-can-do-with-MuST](https://github.com/mstsuite/MuST/wiki/Physics-you-can-do-with-MuST)
 
 ## KKR
