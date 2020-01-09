@@ -9,6 +9,9 @@ under a BSD 3-clause license.
 
 ![MuSt_software](https://user-images.githubusercontent.com/13786069/72037956-6d983a00-3265-11ea-8789-e7cab5b45436.png)
 
+![MuSt_software2](https://user-images.githubusercontent.com/13786069/72038970-efd62d80-3268-11ea-8815-95581764b5b2.png)
+
+
 
 MuST is developed based on full-potential multiple scattering theory, also
 known as the Korringa-Kohn-Rostoker (KKR) method, with Green's function approach. It is
