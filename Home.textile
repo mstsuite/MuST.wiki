@@ -1,21 +1,22 @@
 # Welcome to the MuST wiki!
 
-MuST is a research project supported by National Science Foundation to build
+MuST is a research project supported by the National Science Foundation to build
 a public ab initio electronic structure calculation software package,
 with petascale and beyond computing capability, for the first principles
 study of quantum phenomena in disordered materials. The MuST package is now
 (as of January 1st, Year 2020) free to download on GitHub (https://github.com/mstsuite/MuST)
 under a BSD 3-clause license.
 
+
 MuST is developed based on full-potential multiple scattering theory, also
-known as Korringa-Kohn-Rostoker (KKR) method, with Green's function approach. It is
+known as the Korringa-Kohn-Rostoker (KKR) method, with Green's function approach. It is
 built upon decades of development of research codes led by Malcolm Stocks, and
 his postdocs and students, in the Theory Group of Metals and Ceramics Division,
 which later became Materials Science and Technology Division, in Oak Ridge National
 Laboratory. The original research codes include Korringa-Kohn-Rostoker Coherent
 Potential Approximation (KKR-CPA), a highly efficient ab initio method for the
 study of random alloys, and Locally Self-consistent Multiple Scattering (LSMS)
-method, a linear scaling ab initio code capable of treating extremely large
+the method, a linear scaling ab initio code capable of treating extremely large
 disordered systems from the first principles using the largest parallel supercomputers
 available. 
 
@@ -37,6 +38,9 @@ the investigation of quantum phase transitions and electron localization in the
 presence of disorder in real materials, and enable the computational study of
 local chemical correlation effects on the magnetic structure, phase stability,
 and mechanical properties of solid state materials with complex structures.
+
+
+# History of MuST development
 
 Ther starting point of the MuST package is the integration of two research codes: LSMS
 (formerly LSMS-3) and MST (formerly MST-2), both are originally based on the legacy LSMS-1
