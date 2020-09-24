@@ -2,6 +2,7 @@
 
 ## Topics:
 1. **Quantum materials**,  by Ka Ming Tam (LSU).
+Slides: [must_materials_intro_KaMing.pdf](https://github.com/mstsuite/MuST/files/5278199/must_materials_intro_KaMing.pdf)
 
 2. **Modeling quantum materials with the disorder**, by Hanna Terletska (MTSU).
 Slides: [QM_part2_Terletska.pdf](https://github.com/mstsuite/MuST/files/5277812/QM_part2_Terletska.pdf)
