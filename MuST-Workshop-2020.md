@@ -1,10 +1,11 @@
 ![image](https://user-images.githubusercontent.com/13786069/94173758-00abeb00-fe5a-11ea-8d9a-f803133068c6.png)
 
+## Topics:
+1.  "Quantum materials" by Ka Ming Tam (LSU).
 
-## Topic 1: "Quantum Materials" by Ka Ming Tam
-
-## Topic 2: "Modeling Quantum Materials with Disorder" by Hanna Terletska
-
+2. "Modeling quantum materials with the disorder" by Hanna Terletska (MTSU).
 Slides: [QM_part2_Terletska.pdf](https://github.com/mstsuite/MuST/files/5277812/QM_part2_Terletska.pdf)
+
+3. "A Short Tutorial on Using MuST" (ab initio study of quantum disordered materials) by Yang Wang (CSU).
 
 
