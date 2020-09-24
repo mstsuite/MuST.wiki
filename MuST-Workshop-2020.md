@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/13786069/94173758-00abeb00-fe5a-11ea-8d9a-f803133068c6.png)
 
 ## Topics:
-1. ** Quantum materials**,  by Ka Ming Tam (LSU).
+1. **Quantum materials**,  by Ka Ming Tam (LSU).
 
 2. **Modeling quantum materials with the disorder**, by Hanna Terletska (MTSU).
 Slides: [QM_part2_Terletska.pdf](https://github.com/mstsuite/MuST/files/5277812/QM_part2_Terletska.pdf)
