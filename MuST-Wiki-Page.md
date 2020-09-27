@@ -1,8 +1,7 @@
 
+            ![image](https://user-images.githubusercontent.com/13786069/94378443-5baa4000-00ef-11eb-91ed-50438ed13b56.png)
 
-![image](https://user-images.githubusercontent.com/13786069/94378360-bee7a280-00ee-11eb-8096-55675c963522.png)
-
-Welcome to the MuST wiki! MuST, a **Mu**ltiple **S**cattering **T**heory based the first principle public computational framework with exascale computing capability for the study of quantum phenomena in disordered materials. 
+> Welcome to the MuST wiki! MuST, a **Mu**ltiple **S**cattering **T**heory based the first principle public computational framework with exascale computing capability for the study of quantum phenomena in disordered materials. 
 
 MuST is developed based on full-potential multiple scattering theory, also
 known as the Korringa-Kohn-Rostoker (KKR) method, with Green's function approach. It is
