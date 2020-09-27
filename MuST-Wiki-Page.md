@@ -1,5 +1,5 @@
 
-            ![image](https://user-images.githubusercontent.com/13786069/94378443-5baa4000-00ef-11eb-91ed-50438ed13b56.png)
+![image](https://user-images.githubusercontent.com/13786069/94378514-d7a48800-00ef-11eb-960a-0076e0a7ef78.png)
 
 > Welcome to the MuST wiki! MuST, a **Mu**ltiple **S**cattering **T**heory based the first principle public computational framework with exascale computing capability for the study of quantum phenomena in disordered materials. 
 
@@ -36,9 +36,9 @@ and KKR-CPA codes and is capable of performing 1) muffin-tin and full-potential;
 spin-polarized, and spin-canted ab initio electronic structure calculations.
 
 
-As shown by model calculations,a strong disorder and localization effects can also be studied within the LSMS
+As shown by model calculation, the strong disorder and localization effects can also be studied within the LSMS
 formalism with cluster embedding in an effective medium with the Typical Medium
 Dynamical Cluster Approximation (TMDCA), which enables a scalable approach for first
 principles studies of quantum materials.
 
-#![image](https://user-images.githubusercontent.com/13786069/94313290-0ed63600-ff44-11ea-9ef7-40c9faf9c2af.png)
+
