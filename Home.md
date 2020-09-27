@@ -1,4 +1,4 @@
-Welcome to the MuST wiki!
+
 ![image](https://user-images.githubusercontent.com/13786069/94378514-d7a48800-00ef-11eb-960a-0076e0a7ef78.png)
 
 > Welcome to the MuST wiki! MuST, a **Mu**ltiple **S**cattering **T**heory based the first principle public computational framework with exascale computing capability for the study of quantum phenomena in disordered materials. 
