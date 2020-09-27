@@ -1,10 +1,7 @@
 
 ![image](https://user-images.githubusercontent.com/13786069/94313290-0ed63600-ff44-11ea-9ef7-40c9faf9c2af.png)
 
-Welcome to the MuST wiki!
-MuST is a public ab initio electronic structure calculation software package,
-with petascale and beyond computing capability, for the first principles
-study of quantum phenomena in disordered materials.
+Welcome to the MuST wiki! MuST, a **Mu**ltiple **S**cattering **T**heory based the first principle public computational framework with exascale computing capability for the study of quantum phenomena in disordered materials. 
 
 MuST is developed based on full-potential multiple scattering theory, also
 known as the Korringa-Kohn-Rostoker (KKR) method, with Green's function approach. It is
@@ -43,3 +40,5 @@ As shown by model calculations,strong disorder and localization effects can also
 formalism with cluster embedding in an effective medium with the Typical Medium
 Dynamical Cluster Approximation (TMDCA), which enables a scalable approach for first
 principles studies of quantum materials.
+
+
