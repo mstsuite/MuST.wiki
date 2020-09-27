@@ -32,15 +32,14 @@ nearly ideal linear scaling with 96% parallel scaling efficiency across the Tita
 at ORNL.
 
 The MST code, maintained by Yang Wang, is mainly written in FORTRAN 90. It focuses on physics
-capabilities, and in the meantime## #  serves as a platform for implementing and testing full-
+capabilities, and in the meantime serves as a platform for implementing and testing full-
 potential multiple scattering theory and its numerical algorithms. It consists of LSMS, KKR,
 and KKR-CPA codes and is capable of performing 1) muffin-tin and full-potential;
 2) non-relativistic, scalar-relativistic, and fully-relativistic; and 3) non-spin-polarized,
 spin-polarized, and spin-canted ab initio electronic structure calculations.
 
 
-It is originally suggested by Mark Jarrell, and also shown by model calculations,
-that strong disorder and localization effects can also be studied within the LSMS
+As shown by model calculations,strong disorder and localization effects can also be studied within the LSMS
 formalism with cluster embedding in an effective medium with the Typical Medium
 Dynamical Cluster Approximation (TMDCA), which enables a scalable approach for first
 principles studies of quantum materials.
