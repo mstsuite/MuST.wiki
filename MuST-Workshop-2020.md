@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/13786069/94177215-d3ae0700-fe5e-11ea-86f7-e90b67e3cb1a.png)
 
-## Topics:
+## Lectures:
 1. **Quantum materials**,  by Ka Ming Tam (LSU).
 Slides: [must_materials_intro_KaMing.pdf](https://github.com/mstsuite/MuST/files/5278199/must_materials_intro_KaMing.pdf)
 
