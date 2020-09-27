@@ -11,9 +11,6 @@ under a BSD 3-clause license.
 ![MuSt_software2](https://user-images.githubusercontent.com/13786069/72038970-efd62d80-3268-11ea-8815-95581764b5b2.png)
 
 
-
-
-
 The **ultimate goal** of MuST project is to provide a computational framework for
 the investigation of quantum phase transitions and electron localization in the
 presence of disorder in real materials, and enable the computational study of
@@ -37,32 +34,6 @@ and software engineering communities. The current participants of the MuST proje
 
 
 
-## History of MuST development
-
-Ther starting point of the MuST package is the integration of two research codes: LSMS
-(formerly LSMS-3) and MST (formerly MST-2), both are originally based on the legacy LSMS-1
-code developed in the mid of 1990s in Oak Ridge National Laboratory.
-
-The LSMS code, maintained by Markus Eisenbach, is mainly written in C++. It consists
-of muffin-tin LSMS with an interface for Monte-Carlo simulation driver. The LSMS code
-is one of the baseline benchmark codes for DoE COREL systems and has also been selected as
-one of the CAAR projects for exascale computing on Frontier system. The LSMS code demonstrates
-nearly ideal linear scaling with 96% parallel scaling efficiency across the Titan machine
-at ORNL.
-
-The MST code, maintained by Yang Wang, is mainly written in FORTRAN 90. It focuses on physics
-capabilities, and in the meantime## #  serves as a platform for implementing and testing full-
-potential multiple scattering theory and its numerical algorithms. It consists of LSMS, KKR,
-and KKR-CPA codes and is capable of performing 1) muffin-tin and full-potential;
-2) non-relativistic, scalar-relativistic, and fully-relativistic; and 3) non-spin-polarized,
-spin-polarized, and spin-canted ab initio electronic structure calculations.
-
-
-It is originally suggested by Mark Jarrell, and also shown by model calculations,
-that strong disorder and localization effects can also be studied within the LSMS
-formalism with cluster embedding in an effective medium with the Typical Medium
-Dynamical Cluster Approximation (TMDCA), which enables a scalable approach for first
-principles studies of quantum materials.
 
 # MuST Installation  Instructions
 
