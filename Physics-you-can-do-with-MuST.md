@@ -37,3 +37,26 @@ The simplest model to capture such effects of disorder is the Anderson model, i.
 
 The KKR-CPA approach uses such approximation in the MuST package.
 
+***
+
+# _Ab initio_ approache to ordered structures
+
+## Korringa-Kohn-Rostoker (KKR) Method
+
+The executable for running KKR calculations is MuST/bin/mst2 (or equivalently, MuST/MST/bin/mst2).
+
+***
+
+# _Ab initio_ approaches to disordered structures
+
+## Korringa-Kohn-Rostoker with Coherent Potential Approximation (KKR-CPA) Method
+
+The executable for running KKR-CPA calculations is MuST/bin/mst2 (or equivalently, MuST/MST/bin/mst2).
+
+## Korringa-Kohn-Rostoker with Special Quasi-random Structure (KKR-SQS) Method
+
+The executable for running the KKR calculations for the SQS structures is MuST/bin/mst2 (or equivalently, MuST/MST/bin/mst2).
+
+## Locally Self-consistent Multiple Scattering (LSMS) Method
+
+The executable for running LSMS calculation is MuST/bin/mst2 (or equivalently, MuST/MST/bin/mst2). Alternatively, one may choose to run MuST/bin/lsms (or equivalently, MuST/lsms/bin/lsms), which is the high performance version of LSMS with a different input data format than mst2.
