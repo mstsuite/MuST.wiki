@@ -3,7 +3,7 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
 
 
 ## Electron localization: turning conductor into insulator using disorder.
-One of the most prominent examples of the effect of disorder is the electron localization or the Anderson localization. This is a quantum effect when scattering electrons off impurities causes their spatial confinement, i.e. localization. In 3D, such effect can be used to turn a conductor into an insulator at some critical value of disorder in a sample.
+One of the most prominent examples of the effect of disorder is the electron localization or the Anderson localization. This is a quantum effect when electron scattering off impurities causes their spatial confinement, i.e. localization. In 3D, such effect can be used to turn a conductor into an insulator at some critical value of disorder in a sample.
 ![image](https://user-images.githubusercontent.com/13786069/94379410-bb0b4e80-00f5-11eb-98f2-44abfdcb2fad.png)
 
 ## Modeling disorder: Anderson Model
