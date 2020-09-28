@@ -2,6 +2,8 @@
 
 The disorder, i.e., impurities and imperfections, is inevitably present in real materials. It can appear naturally, e.g. as defects during the growth of the sample, or it can be intentionally introduced into the system. 
 
+![image](https://user-images.githubusercontent.com/13786069/94379330-2bfe3680-00f5-11eb-9ab2-ef5233c46442.png)
+
 
 
 
