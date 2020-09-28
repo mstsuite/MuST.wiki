@@ -57,17 +57,17 @@ The executable for running KKR-CPA calculations is MuST/bin/mst2 (or equivalentl
 
 The special quasi-random structure method (SQS) method use a quasi-random configuration in a finite-size supercell to represent the true random configurations. The minimization of the correlation function is achieved through simulated annealing. MuST itself does not provide SQS generation capability, but one can obtain them easily by using the widely used [ATAT package](https://alum.mit.edu/www/avdw/atat/).
 
-The installation of ATAT is simple. In the ATAT directory, type:*make; make install;*
+The installation of ATAT is simple. In the ATAT directory, type: <code> make; make install;</code>.
 
 To generate SQS structure, you need two codes in ATAT: *corrdump* and *mcsqs*. First, you need to specify an input file named *rndstr.in* for *corrdump*. As an example, the input file for BCC random solid solution of Nb0.7Ti0.3, the *rndstr.in* file is:
 <code>
-1 1 1 90 90 90 \
-0.5 0.5 -0.5 \
-0.5 -0.5 0.5 \
--0.5 0.5 0.5 \
-.0 .0 .0 Nb=.7,Ti=.3
+1 1 1 90 90 90 <br>
+0.5 0.5 -0.5 <br>
+0.5 -0.5 0.5 <br>
+-0.5 0.5 0.5 <br>
+.0 .0 .0 Nb=.7,Ti=.3 <br>
 </code>
-Then you can generate two files *cluster.out* and *sym.out* with command:\ 
+Then you can generate two files *cluster.out* and *sym.out* with command: <br>
 <code>
 corrdump -l=rndstr.in -ro -noe -nop -clus -2=1.6 -3=1.11
 </code>
