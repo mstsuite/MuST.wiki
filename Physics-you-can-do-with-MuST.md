@@ -7,7 +7,7 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
 
 The simplest model to capture such effects of disorder is the Anderson model, i.e. the disordered tight-binding model. This model describes electrons hopping in a random potential V. Here the disorder is assumed to be local i.e., imperfections and impurities are assumed to modify the local potential only.
 
-![image](https://user-images.githubusercontent.com/13786069/94379533-98c60080-00f6-11eb-9ceb-0e0ed02b8d01.png)
+![image](https://user-images.githubusercontent.com/13786069/94379847-8220a900-00f8-11eb-830f-b902d031d97b.png)
 
 ## Coherent Potential Approximation (CPA)
  One of the oldest and widely used effective medium approaches for disordered systems is the Coherent Potential Approximation (CPA). 
