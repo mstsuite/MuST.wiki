@@ -39,7 +39,7 @@ The KKR-CPA approach uses such approximation in the MuST package.
 
 ***
 
-# _Ab initio_ approache to ordered structures
+# _Ab initio_ approach to ordered structures
 
 ## Korringa-Kohn-Rostoker (KKR) Method
 
