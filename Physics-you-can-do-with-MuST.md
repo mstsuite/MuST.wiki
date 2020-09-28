@@ -55,17 +55,19 @@ The executable for running KKR-CPA calculations is MuST/bin/mst2 (or equivalentl
 
 ## Korringa-Kohn-Rostoker with Special Quasi-random Structure (KKR-SQS) Method
 
-The special quasi-random structure method (SQS) method use a quasi-random configuration in a finite-size supercell to represent the true random configurations. The minimization of the correlation function is achieved through simulated annealing. MuST itself does not provide SQS generation capability, but one can obtain them easily by using the widely used ATAT package (https://alum.mit.edu/www/avdw/atat/).
+The special quasi-random structure method (SQS) method use a quasi-random configuration in a finite-size supercell to represent the true random configurations. The minimization of the correlation function is achieved through simulated annealing. MuST itself does not provide SQS generation capability, but one can obtain them easily by using the widely used [ATAT package](https://alum.mit.edu/www/avdw/atat/).
 
-The installation of ATAT is simple. In the ATAT directory, type:
-make;
-make install;
+The installation of ATAT is simple. In the ATAT directory, type:*make; make install;*
 
-To generate SQS structure, you need two codes in ATAT, *corrdump* and *mcsqs*
-
-
-Generate cluster.out and sym.out, -2 and -3 specify pair and ternary interaction
+To generate SQS structure, you need two codes in ATAT: *corrdump* and *mcsqs*. First, you need to specify an input file named *rndstr.in* for *corrdump*. As an example, the input file for BCC random solid solution of Nb0.7Ti0.3, the *rndstr.in* file is:
+1 1 1 90 90 90
+0.5 0.5 -0.5
+0.5 -0.5 0.5
+-0.5 0.5 0.5
+.0 .0 .0 Nb=.7,Ti=.3
+Then you can generate two files *cluster.out* and *sym.out* with command: 
 corrdump -l=rndstr.in -ro -noe -nop -clus -2=1.6 -3=1.11
+The -2 and -3 flags specify the cut-off radii for pair and ternary interactions. For details you can refer to the [ATAT manual](https://www.brown.edu/Departments/Engineering/Labs/avdw/atat/manual/manual.html).
 
 
 ## Locally Self-consistent Multiple Scattering (LSMS) Method
