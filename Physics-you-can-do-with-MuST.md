@@ -1,4 +1,4 @@
-The disorder, i.e., impurities and imperfections, is inevitably present in real materials. It can appear naturally, e.g. as defects during the growth of the sample, or it can be intentionally introduced into the system. It is realized that disorder can be used as a powerful controlling tool to manipulate the properties of materials. 
+The disorder, i.e., impurities and imperfections, is inevitably present in real materials. It can appear naturally or can be introduced intentionally into the sample via doping. It has been realized that disorder can be used as a powerful controlling tool to manipulate the properties of materials. 
 ***
 
 
