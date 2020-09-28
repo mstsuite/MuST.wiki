@@ -16,5 +16,5 @@ The simplest model to capture such effects of disorder is the Anderson tight-bin
 
 ## Coherent Potential Approximation (CPA)
  One of the oldest and widely used effective medium approaches for disordered systems is the Coherent Potential Approximation (CPA). 
-![image](https://user-images.githubusercontent.com/13786069/94379665-81d3de00-00f7-11eb-80cd-454f737ec89f.png)
+![image](https://user-images.githubusercontent.com/13786069/94379700-ba73b780-00f7-11eb-83e4-0894158f3dfc.png)
 
