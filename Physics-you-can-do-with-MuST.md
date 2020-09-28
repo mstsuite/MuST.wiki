@@ -13,6 +13,9 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
 
 
 ## Electron localization: turning conductor into insulator using disorder.
+
+***
+
 One of the most prominent examples of the effect of disorder is the electron localization or the Anderson localization. This is a quantum effect when electron scattering off impurities causes their spatial confinement, i.e. localization. In 3D, such effect can be used to turn a conductor into an insulator at some critical value of disorder in a sample.
 ![image](https://user-images.githubusercontent.com/13786069/94379410-bb0b4e80-00f5-11eb-98f2-44abfdcb2fad.png)
 
@@ -22,7 +25,13 @@ The simplest model to capture such effects of disorder is the Anderson model, i.
 
 ![image](https://user-images.githubusercontent.com/13786069/94379847-8220a900-00f8-11eb-830f-b902d031d97b.png)
 
+
+***
+
 ## Coherent Potential Approximation (CPA)
+
+***
+
  One of the oldest and widely used effective medium approaches for disordered systems is the Coherent Potential Approximation (CPA). 
 ![image](https://user-images.githubusercontent.com/13786069/94379700-ba73b780-00f7-11eb-83e4-0894158f3dfc.png)
 
