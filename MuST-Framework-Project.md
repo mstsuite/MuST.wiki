@@ -37,17 +37,34 @@ and software engineering communities. The current participants of the MuST proje
 
 # MuST Installation  Instructions
 
-* Down the package 
-> git clone [https://github.com/mstsuite/MuST](https://github.com/mstsuite/MuST)
+1\. Download the package 
 
-* Modify/Create your own architecture file, _your_architecture_file_, under the MuST/architecture/ directory
+\> git clone [https://github.com/mstsuite/MuST](https://github.com/mstsuite/MuST)
 
-* Build the executables
-> cd MuST
-> make _your_architecture_file_ 
-> make install
+2\. Modify/Create your own architecture file, _your_architecture_file_, under the MuST/architecture/ directory
 
-* If the above procedures are successful, the binaries are created under directory MuST/bin/. 
+3\. Build the excutables
+
+\> cd MuST
+
+\> make _your_architecture_file_ 
+
+\> make install
+
+If the above procedures are successful, the excutable binaries are created under directory MuST/bin/. 
+
+# Update the MuST Package on Your Computer 
+
+MuST package are periodically updated with new releases, including bug fixes and addiontional functionalities. You may update and rebuild your code using the following commands.
+
+\> cd MuST
+
+\> git pull
+
+\> make clean
+
+\> make _your_architecture_file_
+
 # Physics of MuST
 
 Here you can find more information on the physics of MuST.
