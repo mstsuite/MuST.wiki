@@ -1,4 +1,14 @@
-The disorder, i.e., impurities and imperfections, is inevitably present in real materials. It can appear naturally or can be introduced intentionally into the sample via doping. It has been realized that disorder can be used as a powerful controlling tool to manipulate the properties of materials. 
+The disorder, i.e., impurities and imperfections, is inevitably present in real materials. It can appear naturally or can be introduced intentionally into the sample via doping. It has been realized that disorder can be used as a powerful controlling tool to manipulate the properties of materials. It can cause electron localization, band broadening, change the transport, mechanical and thermal properties of materials.
+
+<ul>
+  <li>Please see below some aspects of the physics of disodered systems you can do with codes avaialble via  MuST package:
+    <ul>
+      <li>Electron localization</li>
+      <li>CPA analyis of disodered materials</li>
+    </ul>
+</li>
+</ul>
+
 ***
 
 
