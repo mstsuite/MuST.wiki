@@ -32,7 +32,7 @@ The simplest model to capture such effects of disorder is the Anderson model, i.
 
 ***
 
- One of the oldest and widely used effective medium approaches for disordered systems is the Coherent Potential Approximation (CPA). 
+ One of the oldest and widely used effective medium approaches for disordered systems is the Coherent Potential Approximation (CPA). It is a local approximation that has been found to be very successful for the description of the spectral functions of the disordered medium. 
 ![image](https://user-images.githubusercontent.com/13786069/94379700-ba73b780-00f7-11eb-83e4-0894158f3dfc.png)
 
 The KKR-CPA approach uses such approximation in the MuST package.
