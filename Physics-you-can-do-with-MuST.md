@@ -61,13 +61,13 @@ The installation of ATAT is simple. In the ATAT directory, type:*make; make inst
 
 To generate SQS structure, you need two codes in ATAT: *corrdump* and *mcsqs*. First, you need to specify an input file named *rndstr.in* for *corrdump*. As an example, the input file for BCC random solid solution of Nb0.7Ti0.3, the *rndstr.in* file is:
 <code>
-1 1 1 90 90 90
-0.5 0.5 -0.5
-0.5 -0.5 0.5
--0.5 0.5 0.5
+1 1 1 90 90 90 \
+0.5 0.5 -0.5 \
+0.5 -0.5 0.5 \
+-0.5 0.5 0.5 \
 .0 .0 .0 Nb=.7,Ti=.3
 </code>
-Then you can generate two files *cluster.out* and *sym.out* with command: 
+Then you can generate two files *cluster.out* and *sym.out* with command:\ 
 <code>
 corrdump -l=rndstr.in -ro -noe -nop -clus -2=1.6 -3=1.11
 </code>
