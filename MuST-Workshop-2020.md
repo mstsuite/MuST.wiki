@@ -1,4 +1,7 @@
 ![image](https://user-images.githubusercontent.com/13786069/94177215-d3ae0700-fe5e-11ea-86f7-e90b67e3cb1a.png)
+The goal of this workshop is to train students and postdocs on numerical tools for quantum materials with the disorder. Nowadays, quantum materials are at the forefront of modern condensed matter physics, quantum chemistry, and material science research. One of the challenges is to understand and control the role of disorder in such systems. In this workshop, you will learn about the quantum materials, how the disorder affects their properties, and get hands-on training on how to use CPA, TMT, KKR-CPA and LSMS codes within the MuST package to study various aspects of the disorder.
+***
+
 
 ## Lectures:
 1. **Quantum materials**,  by Ka Ming Tam (LSU).
