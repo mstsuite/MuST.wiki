@@ -116,6 +116,10 @@ print(ele_count)
 </code></pre>
 For example, assuming `bestcorr.out` is in directory `SQS/NbTi`, put `atat_2_mst.py` in `SQS`, you need to type `python atat_2_mst.py NbTi 6.0`, then the `position.dat` file will be generated in `SQS/NbTi`. Note that `NbTi` is the name of the folder, and `6.0` is the lattice constant.
 
+***
+
 ## Locally Self-consistent Multiple Scattering (LSMS) Method
+
+***
 
 The executable for running LSMS calculation is MuST/bin/mst2 (or equivalently, MuST/MST/bin/mst2). Alternatively, one may choose to run MuST/bin/lsms (or equivalently, MuST/lsms/bin/lsms), which is the high performance version of LSMS with a different input data format than mst2.
