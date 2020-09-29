@@ -55,7 +55,7 @@ The executable for running KKR-CPA calculations is MuST/bin/mst2 (or equivalentl
 
 ## Korringa-Kohn-Rostoker with Special Quasi-random Structure (KKR-SQS) Method
 
-The special quasi-random structure method (SQS) method use a quasi-random configuration in a finite-size supercell to represent the true random configurations. The minimization of the correlation function is achieved through simulated annealing. MuST itself does not provide SQS generation capability, but one can obtain them easily by using the widely used [ATAT package](https://alum.mit.edu/www/avdw/atat/).
+The special quasi-random structure method (SQS) method use a quasi-random configuration in a finite-size supercell to represent the true random configuration. The minimization of the correlation function is achieved through simulated annealing. MuST itself does not provide SQS generation capability, but one can obtain them easily by using the widely used [ATAT package](https://alum.mit.edu/www/avdw/atat/).
 
 The installation of ATAT is simple. In the ATAT directory, type:`make; make install;`.
 
