@@ -57,21 +57,67 @@ The executable for running KKR-CPA calculations is MuST/bin/mst2 (or equivalentl
 
 The special quasi-random structure method (SQS) method use a quasi-random configuration in a finite-size supercell to represent the true random configurations. The minimization of the correlation function is achieved through simulated annealing. MuST itself does not provide SQS generation capability, but one can obtain them easily by using the widely used [ATAT package](https://alum.mit.edu/www/avdw/atat/).
 
-The installation of ATAT is simple. In the ATAT directory, type: <code> make; make install;</code>.
+The installation of ATAT is simple. In the ATAT directory, type:`make; make install;`.
 
-To generate SQS structure, you need two codes in ATAT: *corrdump* and *mcsqs*. First, you need to specify an input file named *rndstr.in* for *corrdump*. As an example, the input file for BCC random solid solution of Nb0.7Ti0.3, the *rndstr.in* file is:
-<code>
-1 1 1 90 90 90 <br>
-0.5 0.5 -0.5 <br>
-0.5 -0.5 0.5 <br>
--0.5 0.5 0.5 <br>
-.0 .0 .0 Nb=.7,Ti=.3 <br>
-</code>
-Then you can generate two files *cluster.out* and *sym.out* with command: <br>
+To generate SQS structure, you need two codes in ATAT: `corrdump` and `mcsqs`. First, you need to specify an input file named `rndstr.in` for `corrdump`. As an example, the input file for BCC random solid solution of Nb0.7Ti0.3, the `rndstr.in` file is:
+<code><pre>
+1 1 1 90 90 90 
+0.5 0.5 -0.5
+0.5 -0.5 0.5 
+-0.5 0.5 0.5 
+.0 .0 .0 Nb=.7,Ti=.3 
+</pre></code>
+
+Then you can generate two files `cluster.out` and `sym.out` with command:
 <code>
 corrdump -l=rndstr.in -ro -noe -nop -clus -2=1.6 -3=1.11
 </code>
 The -2 and -3 flags specify the cut-off radii for pair and ternary interactions. For details you can refer to the [ATAT manual](https://www.brown.edu/Departments/Engineering/Labs/avdw/atat/manual/manual.html).
+
+Before running `mcsqs`, we also need to specify the supercell via the `sqscell.out` file. For example,
+<code><pre>
+1 
+5 0 0
+0 3 0
+0 0 2
+</code></pre>
+builds a 5-3-2 BCC supercell. Now you can simply call `mcsqs` with `mcsqs -rc`. The program will keep running until you stop it. You can find the correlation functions of the generated structure in `bestcorr.out`. The generated SQS structure is stored in `bestsqs.out`.
+
+In order to use the generated SQS structure in MuST, we need to convert 'bestsqs.out' to 'position.dat'. This input format conversion can be made with the following python code `atat_2_mst.py`.
+<code><pre>
+import numpy as np
+import os
+import sys
+try:
+    material = str(sys.argv[1])
+    lattice_const = float(sys.argv[2])
+except:
+    print("Error: Please specify material and lattice_constant!")
+print("material: %s"%material)
+print("lattice_const: %f"%lattice_const)
+home_dir=os.getcwd()
+file_mat = os.path.join(home_dir, material)
+filename = os.path.join(file_mat, "bestsqs.out")
+file_out = os.path.join(file_mat, "position.dat")
+with open(filename) as file:
+    data = [i.split() for i in file.readlines()]
+ele_count = {}
+with open(file_out, "w+") as file:
+    file.write("%f\n"%lattice_const)
+    file.write("\n")
+    for line in data[3:6]:
+        file.write("%s\t%s\t%s\n"%(line[0],line[1],line[2]))
+    file.write("\n")
+    for line in data[6:]:
+        file.write("%s\t%s\t%s\t%s\n"%(line[3],line[0],line[1],line[2]))
+        try:
+            ele_count[line[3]] +=1
+        except:
+            ele_count[line[3]] = 1
+print("atom count for each element")
+print(ele_count)
+</code></pre>
+For example, assuming `bestcorr.out` is in directory `SQS/NbTi`, put `atat_2_mst.py` in `SQS`, you need to type `python atat_2_mst.py NbTi 6.0`, then the `position.dat` file will be generated in `SQS/NbTi`. Note that `NbTi` is the name of the folder, and `6.0` is the lattice constant.
 
 
 ## Locally Self-consistent Multiple Scattering (LSMS) Method
