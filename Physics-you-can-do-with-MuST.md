@@ -5,6 +5,7 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
     <ul>
       <li>Electron localization</li>
       <li>CPA analyis of disodered materials</li>
+      <li> _Ab initio_ approach to ordered structures </li>
     </ul>
 </li>
 </ul>
@@ -34,14 +35,15 @@ The simplest model to capture such effects of disorder is the Anderson model, i.
 
  One of the oldest and widely used effective medium approaches for disordered systems is the Coherent Potential Approximation (CPA). It is a local approximation that has been found to be very successful for the description of the spectral functions of the disordered medium. 
 
-The main approximation made in CPA is to assume the local translationally-invariant effective potential, i.e. the exact self-energy is approximated by a  ”coherent potential”. As a result, the CPA is constructed in two steps: 1) map the original disorder lattice problem into an effective medium lattice problem; 2) determine the effective medium self-consistently by placing real impurity in the effective medium, and require  that placing impurity does not change the effective medium, i.e. the disoder-average impurity Green's fucntion and the local effective medium lattice Green's fucntion are the same.
+The main approximation made in CPA is to assume the local translationally-invariant effective potential, i.e. the exact self-energy is approximated by a  ”coherent potential”. As a result, the CPA is constructed in two steps: 1) map the original disorder lattice problem into an effective medium lattice problem; 2) determine the effective medium self-consistently by placing real impurity in the effective medium, and require that placing impurity does not change the effective medium, i.e. the disorder-average impurity Green's function and the local effective medium lattice Green's function are the same.
 
-Numerically, the self-consistency loop is implemented as following:
+Numerically, the self-consistency loop is implemented as follows:
+![image](https://user-images.githubusercontent.com/13786069/94812796-d8be0980-03bc-11eb-845a-ebd4013fa1a6.png)
  
-                
-![image](https://user-images.githubusercontent.com/13786069/94379700-ba73b780-00f7-11eb-83e4-0894158f3dfc.png)
 
 The KKR-CPA approach uses such approximation in the MuST package.
+
+***
 
 ***
 
