@@ -4,7 +4,7 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
   <li>Please see below some aspects of the physics of disodered systems you can do with codes avaialble via  MuST package:
     <ul>
       <li>Electron localization</li>
-      <li> Model Hamiltonian Approach to disodered systesm: 
+      <li> Model Hamiltonian Approaches to disordered systems: 
          the Coherent Potential Approximation (CPA); 
          the Typical Medium Method (TMT);
       <li> _Ab initio_ approach to ordered structures </li>
@@ -15,7 +15,6 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
 
 ***
 
-
 ## Electron localization: turning conductor into insulator using disorder.
 
 ***
@@ -24,12 +23,13 @@ One of the most prominent examples of the effect of disorder is the electron loc
 ![image](https://user-images.githubusercontent.com/13786069/94379410-bb0b4e80-00f5-11eb-98f2-44abfdcb2fad.png)
 
 
-***
-
-## Coherent Potential Approximation (CPA)
 
 ***
 
+# Model Hamiltonian Approach to disordered systems(TMT);
+
+***
+##  Coherent Potential Approximation (CPA)
  One of the oldest and widely used effective medium approaches for disordered systems is the Coherent Potential Approximation (CPA). It is a local approximation that has been found to be very successful for the description of the spectral functions of the disordered medium. 
 
 The main approximation made in CPA is to assume the local translationally-invariant effective potential, i.e. the exact self-energy is approximated by a  ”coherent potential”. As a result, the CPA is constructed in two steps: 1) map the original disorder lattice problem into an effective medium lattice problem; 2) determine the effective medium self-consistently by placing real impurity in the effective medium, and require that placing impurity does not change the effective medium, i.e. the disorder-average impurity Green's function and the local effective medium lattice Green's function are the same.
@@ -40,9 +40,10 @@ Numerically, the self-consistency loop is implemented as follows:
 
 The KKR-CPA approach uses such approximation in the MuST package.
 
-***
+##  The Typical Medium Method. 
 
 ***
+
 
 # _Ab initio_ approach to ordered structures
 
