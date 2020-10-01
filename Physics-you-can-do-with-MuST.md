@@ -20,12 +20,6 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
 One of the most prominent examples of the effect of disorder is the electron localization or the Anderson localization. This is a quantum effect when electron scattering off impurities causes their spatial confinement, i.e. localization. In 3D, such effect can be used to turn a conductor into an insulator at some critical value of disorder in a sample.
 ![image](https://user-images.githubusercontent.com/13786069/94379410-bb0b4e80-00f5-11eb-98f2-44abfdcb2fad.png)
 
-## Modeling disorder: Anderson Model
-
-The simplest model to capture such effects of disorder is the Anderson model, i.e. the disordered tight-binding model. This model describes electrons hopping in a random potential V. Here the disorder is assumed to be local i.e., imperfections and impurities are assumed to modify the local potential only.
-
-![image](https://user-images.githubusercontent.com/13786069/94379847-8220a900-00f8-11eb-830f-b902d031d97b.png)
-
 
 ***
 
