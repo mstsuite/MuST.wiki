@@ -4,8 +4,11 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
   <li>Please see below some aspects of the physics of disodered systems you can do with codes avaialble via  MuST package:
     <ul>
       <li>Electron localization</li>
-      <li>CPA analyis of disodered materials</li>
+      <li> Model Hamiltonian Approach to disodered systesm: 
+         the Coherent Potential Approximation (CPA); 
+         the Typical Medium Method (TMT);
       <li> _Ab initio_ approach to ordered structures </li>
+      <li> Korringa-Kohn-Rostoker (KKR) Method </li>
     </ul>
 </li>
 </ul>
