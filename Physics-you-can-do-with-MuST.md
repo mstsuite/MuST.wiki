@@ -4,7 +4,7 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
   <li>Please see below some aspects of the physics of disodered systems you can do with codes avaialble via  MuST package:
     <ul>
       <li>Electron localization</li>
-      <li> Model Hamiltonian Approaches to disordered systems: 
+      <li> Effective medium approaches of disordered systems: 
          the Coherent Potential Approximation (CPA); 
          the Typical Medium Method (TMT);
       <li> _Ab initio_ approach to ordered structures </li>
@@ -26,7 +26,7 @@ One of the most prominent examples of the effect of disorder is the electron loc
 
 ***
 
-# Model Hamiltonian Approach to disordered systems(TMT);
+# Effective medium approaches of disordered systems
 
 ***
 ##  Coherent Potential Approximation (CPA)
