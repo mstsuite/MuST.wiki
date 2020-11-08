@@ -18,7 +18,7 @@ local chemical correlation effects on the magnetic structure, phase stability,
 and mechanical properties of solid state materials with complex structures.
 
 # MuST Team
-<img width="921" alt="MuST_Team_2" src="https://user-images.githubusercontent.com/13786069/98481881-2b13f680-21c3-11eb-8735-99f5c61eff13.png">
+<img width="917" alt="MuST_Team_2" src="https://user-images.githubusercontent.com/13786069/98481934-8ba33380-21c3-11eb-9a44-e56880767272.png">
 
 The MuST project is a team effort, requiring to involve dedicated researchers from condensed
 matter physics, high-performance computing, computational materials science, applied mathematics
