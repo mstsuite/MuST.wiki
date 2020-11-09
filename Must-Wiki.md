@@ -15,6 +15,7 @@ the method, a linear scaling ab initio code capable of treating extremely large
 disordered systems from the first principles using the largest parallel supercomputers
 available. 
 
+
 ## History of MuST development
 
 Ther starting point of the MuST package is the integration of two research codes: LSMS
@@ -42,3 +43,7 @@ Dynamical Cluster Approximation (TMDCA), which enables a scalable approach for f
 principles studies of quantum materials.
 
 
+## Online Presentations
+
+A [MuST Youtube Channel]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ) has been created to allow viewing our webinar and workshop series online. You may click the [link]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ) or copy & paste "
+https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ" to your browser to enter the MuST Youtube Channel.
