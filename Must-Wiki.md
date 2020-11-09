@@ -45,5 +45,6 @@ principles studies of quantum materials.
 
 ## Online Presentations
 
-A [MuST Youtube Channel]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ) has been created to allow viewing our webinar and workshop series online. You may click the [link]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ) or copy & paste "
-https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ" to your browser to enter the MuST Youtube Channel.
+A [MuST Youtube Channel]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ), called "MuST Program for Disordered Materials," has been created to allow viewing our webinar and workshop series online. You may click the [link]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ) or copy & paste "https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ" to your browser to enter the channel. 
+
+Please subscribe this Youtube channel!
