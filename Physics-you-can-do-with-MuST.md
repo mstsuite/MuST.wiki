@@ -5,25 +5,39 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
     <ul>
       <li>Electron localization</li>
       <li> Effective medium approaches of disordered systems: 
-                * the Coherent Potential Approximation (CPA)   
-                * the Typical Medium Method (TMT)
+           <ul>
+                <li> the Coherent Potential Approximation (CPA)   
+                <li> the Typical Medium Method (TMT)    
+           </ul>
       <li> _Ab initio_ electronic structure calculation of ordered structures </li>
-                * Korringa-Kohn-Rostoker (KKR) Method      
-                * Locally self-consistent multiple scattering (LSMS) method          
+           <ul>
+                <li> Korringa-Kohn-Rostoker (KKR) method      
+                <li> Locally self-consistent multiple scattering (LSMS) method       
+           </ul>   
       <li> _Ab initio_ electronic structure calculation of disordered structures </li>
-                * KKR-CPA/CA-KKR-CPA method for random alloys with an underlying lattice    
-                * LSMS method for large unit cell simulating a disordered structure        
-      <li> Electronic transport with Kubo-Greenwood formula </li>
-                * KKR-CPA/CA-KKR-CPA method            
+           <ul>
+                <li> KKR-CPA/CA-KKR-CPA method applied to random alloys with an underlying lattice    
+                <li> LSMS method applied to large unit cells simulating disordered structures
+                <li> KKR/LSMS with SQS approach        
+           </ul>
+      <li> Electronic transport calculation using Kubo-Greenwood formula </li>
+           <ul>
+                <li> KKR-CPA/CA-KKR-CPA method            
+           </ul>
       <li> Computational capabilities </li>
-                * Non-spin-polarized/spin-polarized/spin-canted
-                * Muffin-tin potential/ASA potential/Full-potential
-                * Non-relativistic/Scalar-relativistic/Fully-relativistic
+           <ul>
+                <li> Non-spin-polarized/Spin-polarized/Spin-canted calculations
+                <li> Muffin-tin potential/ASA potential/Full-potential
+                <li> Non-relativistic/Scalar-relativistic/Fully-relativistic
+                <li> LDA/GGA functionals from LibXC 
+           </ul>
       <li> Physical quantities that can be calculated </li>
-                * Energetics
-                * Local electronic charge and magnetic moment
-                * Hellman-Feynman force
-                * Electronic conductivity/resistivity
+           <ul>
+                <li> Energetics
+                <li> Local electronic charge and magnetic moment
+                <li> Hellman-Feynman force
+                <li> Electronic conductivity/resistivity of random alloys
+           </ul>
     </ul>
 </li>
 </ul>
