@@ -1,14 +1,29 @@
 The disorder, i.e., impurities and imperfections, is inevitably present in real materials. It can appear naturally or can be introduced intentionally into the sample via doping. It has been realized that disorder can be used as a powerful controlling tool to manipulate the properties of materials. It can cause electron localization, band broadening, change the transport, mechanical and thermal properties of materials.
 
 <ul>
-  <li>Please see below some aspects of the physics of disodered systems you can do with codes avaialble via  MuST package:
+  <li>Please see below some aspects of the physics of ordered and disordered systems you can do with the codes available via MuST package:
     <ul>
       <li>Electron localization</li>
       <li> Effective medium approaches of disordered systems: 
-         the Coherent Potential Approximation (CPA); 
-         the Typical Medium Method (TMT);
-      <li> _Ab initio_ approach to ordered structures </li>
-      <li> Korringa-Kohn-Rostoker (KKR) Method </li>
+                * the Coherent Potential Approximation (CPA)   
+                * the Typical Medium Method (TMT)
+      <li> _Ab initio_ electronic structure calculation of ordered structures </li>
+                * Korringa-Kohn-Rostoker (KKR) Method      
+                * Locally self-consistent multiple scattering (LSMS) method          
+      <li> _Ab initio_ electronic structure calculation of disordered structures </li>
+                * KKR-CPA/CA-KKR-CPA method for random alloys with an underlying lattice    
+                * LSMS method for large unit cell simulating a disordered structure        
+      <li> Electronic transport with Kubo-Greenwood formula </li>
+                * KKR-CPA/CA-KKR-CPA method            
+      <li> Computational capabilities </li>
+                * Non-spin-polarized/spin-polarized/spin-canted
+                * Muffin-tin potential/ASA potential/Full-potential
+                * Non-relativistic/Scalar-relativistic/Fully-relativistic
+      <li> Physical quantities that can be calculated </li>
+                * Energetics
+                * Local electronic charge and magnetic moment
+                * Hellman-Feynman force
+                * Electronic conductivity/resistivity
     </ul>
 </li>
 </ul>
