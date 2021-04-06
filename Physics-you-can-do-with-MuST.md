@@ -34,8 +34,9 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
       <li> Physical quantities that can be calculated </li>
            <ul>
                 <li> Energetics
-                <li> Local electronic charge and magnetic moment
-                <li> Hellman-Feynman force
+                <li> The density of states and charge density in individual atomic volumes
+                <li> The electronic charge and magnetic moment of individual atomic volumes
+                <li> Hellman-Feynman force acting on each atom (which requires full-potential calculation)
                 <li> Electronic conductivity/resistivity of random alloys
            </ul>
     </ul>
