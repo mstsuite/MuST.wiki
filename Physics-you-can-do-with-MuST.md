@@ -9,12 +9,12 @@ The disorder, i.e., impurities and imperfections, is inevitably present in real 
                 <li> the Coherent Potential Approximation (CPA)   
                 <li> the Typical Medium Method (TMT)    
            </ul>
-      <li> _Ab initio_ electronic structure calculation of ordered structures </li>
+      <li> Ab initio electronic structure calculation of ordered structures </li>
            <ul>
                 <li> Korringa-Kohn-Rostoker (KKR) method      
                 <li> Locally self-consistent multiple scattering (LSMS) method       
            </ul>   
-      <li> _Ab initio_ electronic structure calculation of disordered structures </li>
+      <li> Ab initio electronic structure calculation of disordered structures </li>
            <ul>
                 <li> KKR-CPA/CA-KKR-CPA method applied to random alloys with an underlying lattice    
                 <li> LSMS method applied to large unit cells simulating disordered structures
