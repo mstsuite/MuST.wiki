@@ -1,3 +1,3 @@
-A [MuST Youtube Channel]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ), called "MuST Program for Disordered Materials," has been created to allow viewing our webinar and workshop series online. You may copy & paste "https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ" to your web browser or simply click the [link]( https://www.youtube.com/channel/UCvlVeAb_m4kvBa-3_q43TIQ) to enter the channel. 
+A [MuST Youtube Channel](https://www.youtube.com/MuSTProgramforDisorderedMaterials), called "MuST Program for Disordered Materials," has been created to allow viewing our webinar and workshop series online. You may copy & paste "https://www.youtube.com/MuSTProgramforDisorderedMaterials" to your web browser or simply click the [link](https://www.youtube.com/MuSTProgramforDisorderedMaterials) to enter the channel. 
 
 Please subscribe to this Youtube channel!
