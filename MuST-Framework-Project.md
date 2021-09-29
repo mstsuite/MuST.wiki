@@ -80,6 +80,6 @@ Here you can find more information on the physics of MuST.
 The current research efforts in the development of MuST are supported in part by NSF Office
 of Advanced Cyberinfrastructure and the Division of Materials Research within the NSF
 Directorate of Mathematical and Physical Sciences under award number 1931367 (Terletska),
-1931445 (Tam), and 1931525 (Wang).
+1931445 (Tam), 1931525 (Wang), and 2103958 (Raghuraman and Widom).
 
 ![NSF2](https://user-images.githubusercontent.com/13786069/72039308-2ceeef80-326a-11ea-9f78-d1e0be890194.png)
