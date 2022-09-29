@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/13786069/94177215-d3ae0700-fe5e-11ea-86f7-e90b67e3cb1a.png)
+![image](<img width="812" alt="Screen Shot 2022-09-29 at 3 27 23 PM" src="https://user-images.githubusercontent.com/13786069/193135232-e375eaaa-dfc6-4b28-ba81-962d9f126230.png">)
 
 
 ## Lectures:
