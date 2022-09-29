@@ -2,7 +2,8 @@
 
 
 ## Slides
-1. **Quantum materials**,  by Hanna Terletska
-Slides: [Must_workshop_Day1_slides_2022-upload.pdf]
+1. **Quantum materials** 
+Slides: [Must_workshop_Day1_slides_2022-upload.pdf](https://github.com/mstsuite/MuST/files/5278199/must_materials_intro_KaMing.pdf)
+
 
 
