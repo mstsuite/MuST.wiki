@@ -16,12 +16,11 @@ The **ultimate goal** of MuST project is to provide a computational framework fo
 the investigation of quantum phase transitions and electron localization in the
 presence of disorder in real materials, and enable the computational study of
 local chemical correlation effects on the magnetic structure, phase stability,
-and mechanical properties of solid state materials with complex structures.
+and mechanical properties of solid-state materials with complex structures.
 
 # MuST Team
 ![](https://user-images.githubusercontent.com/13786069/230907854-5d94cd19-c857-4248-a8f6-91f88a956982.png)
 
-<img width="917" alt="MuST_Team_2" src="https://user-images.githubusercontent.com/13786069/98481934-8ba33380-21c3-11eb-9a44-e56880767272.png">
 
 The MuST project is a team effort, requiring to involve dedicated researchers from condensed
 matter physics, high-performance computing, computational materials science, applied mathematics
