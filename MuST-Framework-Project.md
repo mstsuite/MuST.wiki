@@ -20,6 +20,7 @@ and mechanical properties of solid state materials with complex structures.
 
 # MuST Team
 <img width="917" alt="MuST_Team_2" src="https://user-images.githubusercontent.com/13786069/98481934-8ba33380-21c3-11eb-9a44-e56880767272.png">
+![MuSt_software2](https://user-images.githubusercontent.com/13786069/72038970-efd62d80-3268-11ea-8815-95581764b5b2.png)
 
 The MuST project is a team effort, requiring to involve dedicated researchers from condensed
 matter physics, high-performance computing, computational materials science, applied mathematics
