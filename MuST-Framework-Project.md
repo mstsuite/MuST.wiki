@@ -34,7 +34,13 @@ and software engineering communities. The current participants of the MuST proje
 * Tam, Ka-Ming (Department of Physics, Louisianna State University, USA)
 * Terletska, Hanna (Department of Physics, Middle Tennessee State University, USA)
 * Chioncel, Liviu (Institute of Physics, Augsburg University, Germany)
-
+* Mondal, Wasim (Department of Physics, Middle Tennessee State University, USA)
+* Dobrosavljevic, Vlad (Department of Physics, Florida State University, USA)
+* Karabin, Mariia (Oak Ridge National Laboratory, USA)
+* Widom, Michael (Carnegie Mellon University, USA)
+* Liang, Xia (Pittsburgh Supercomputing Center, Carnegie Mellon University, USA)
+* Raghuraman, Vishnu (Pittsburgh Supercomputing Center, Carnegie Mellon University, USA)
+* Anna, Egel (Pittsburgh Supercomputing Center, Carnegie Mellon University, USA)
 
 
 
