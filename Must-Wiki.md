@@ -18,7 +18,7 @@ available.
 
 ## History of MuST development
 
-Ther starting point of the MuST package is the integration of two research codes: LSMS
+The starting point of the MuST package is the integration of two research codes: LSMS
 (formerly LSMS-3) and MST (formerly MST-2), both are originally based on the legacy LSMS-1
 code developed in the mid of 1990s in Oak Ridge National Laboratory.
 
