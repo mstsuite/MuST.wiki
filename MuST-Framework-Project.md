@@ -7,7 +7,7 @@ study of quantum phenomena in disordered materials. The MuST package is now
 (as of January 1st, Year 2020) free to download on GitHub (https://github.com/mstsuite/MuST)
 under a BSD 3-clause license.
 
-Homepage of the MuST Project: [https://must-project.github.io/Webpage/](https://must-project.github.io/Webpage/)
+Homepage for the MuST Project: [https://must-project.github.io/Webpage/](https://must-project.github.io/Webpage/)
 
 YouTube channel: https://www.youtube.com/MuSTProgramforDisorderedMaterials
 
